@@ -3,7 +3,7 @@ const { describe, it } = require("node:test");
 const assert = require("node:assert/strict");
 
 const conversions = require("..");
-const assertThrows = require("./helpers/assertThrows");
+const assertThrows = require("./helpers/assertThrows.js");
 
 describe("WebIDL object type", () => {
   const sut = conversions.object;
