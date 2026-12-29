@@ -4,7 +4,7 @@ const assert = require("node:assert/strict");
 const vm = require("node:vm");
 const { MessageChannel } = require("node:worker_threads");
 
-const assertThrows = require("./helpers/assertThrows");
+const assertThrows = require("./helpers/assertThrows.js");
 const conversions = require("..");
 
 function commonNotOk(sut) {
