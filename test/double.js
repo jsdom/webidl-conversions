@@ -79,15 +79,15 @@ function commonRestricted(sut) {
 
 function commonUnrestricted(sut) {
   it("should return `NaN` for no argument", () => {
-    assert(isNaN(sut()));
+    assert(Number.isNaN(sut()));
   });
 
   it("should return `NaN for `undefined`", () => {
-    assert(isNaN(sut(undefined)));
+    assert(Number.isNaN(sut(undefined)));
   });
 
   it("should return `NaN for `NaN`", () => {
-    assert(isNaN(sut(NaN)));
+    assert(Number.isNaN(sut(NaN)));
   });
 
   it("should return `+Infinity` for `+Infinity`", () => {
@@ -99,7 +99,7 @@ function commonUnrestricted(sut) {
   });
 
   it('should return `NaN for `" 123,123 "` (since it becomes `NaN`)', () => {
-    assert(isNaN(sut(" 123,123 ")));
+    assert(Number.isNaN(sut(" 123,123 ")));
   });
 }
 
